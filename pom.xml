@@ -11,6 +11,8 @@
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <exec.mainClass>cat.escolapia.DictionaryAttack</exec.mainClass>
     </properties>
 
     <dependencies>
@@ -20,4 +22,17 @@
             <version>3.0.8</version>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <configuration>
+                    <mainClass>cat.escolapia.DictionaryAttack</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>
