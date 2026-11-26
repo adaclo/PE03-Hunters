@@ -1,6 +1,8 @@
 package cat.escolapia;
 
 import cat.escolapia.Algoritmes.NumCracker;
+import cat.escolapia.Algoritmes.AlphaCracker;
+import cat.escolapia.Algoritmes.DiccionariCracker;
 import cat.escolapia.Algoritmes.VariantCracker;
 
 import java.util.Scanner;
@@ -20,10 +22,10 @@ public class Main {
                     NumCracker.executar("documents/01_caixa_forta.pdf");
                     break;
                 case 2:
-                    System.out.println("Missio 2 encara no implementada.");
+                    AlphaCracker.executar("documents/02_projecte_secret.pdf");
                     break;
                 case 3:
-                    System.out.println("Missio 3 encara no implementada.");
+                    DiccionariCracker.executar("documents/03_contrasenya_director.pdf", "documents/diccionari.txt");
                     break;
                 case 4:
                     VariantCracker.executar("documents/04_arxiu_ultrasecret.pdf", "documents/diccionari.txt");

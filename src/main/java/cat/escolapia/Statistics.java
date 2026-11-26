@@ -11,6 +11,14 @@ public class Statistics {
         missio1 = formatarResultat(intents, temps, password);
     }
 
+    public static void guardarMissio2(int intents, double temps, String password) {
+        missio2 = formatarResultat(intents, temps, password);
+    }
+
+    public static void guardarMissio3(int intents, double temps, String password) {
+        missio3 = formatarResultat(intents, temps, password);
+    }
+
     public static void guardarMissio4(int intents, double temps, String password) {
         missio4 = formatarResultat(intents, temps, password);
     }
